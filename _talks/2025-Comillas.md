@@ -12,12 +12,12 @@ In February 2025, I was invited to speak at the **Biosignals** course at **Unive
 
 The session focused on:
 
-- 🫀 My research on **ECG-based biometric identification**
-- 🔍 Adapting the method for **atrial fibrillation (AFib) detection**
-- 🧠 Using deep learning with **convolutional neural networks (CNNs)**
-- 🖼️ Visual representation of ECG signals as **electrocardiomatrices (ECMs)** or heatmaps
-- 🔐 Exploring the potential of these methods for **health monitoring and security applications**
+- My research on **ECG-based biometric identification**
+- Adapting the method for **atrial fibrillation (AFib) detection**
+- Using deep learning with **convolutional neural networks (CNNs)**
+- Visual representation of ECG signals as **electrocardiomatrices (ECMs)** or heatmaps
+- Exploring the potential of these methods for **health monitoring and security applications**
 
 The talk highlighted how a methodology originally designed for secure patient identification was repurposed to detect cardiac pathologies, showing the versatility and robustness of ECG-based approaches in personalized healthcare.
 
-📁 **Slides available on Zenodo**: [10.5281/zenodo.14865968](https://zenodo.org/records/14865968)
+**Slides available on Zenodo**: [10.5281/zenodo.14865968](https://zenodo.org/records/14865968)

@@ -15,8 +15,8 @@ In March 2024, I participated in the **BioImage Model Zoo Enhancements Hackathon
 
 We worked on reworking and expanding the [Bioimage.io](https://bioimage.io) documentation and implemented new features to improve user experience and developer contribution workflows.
 
-🔗 [Hackathon Summary – AI4Life](https://ai4life.eurobioimaging.eu/hackathon-summary-bioimage-model-zoo-enhancements/)  
-🔗 [AI4Life Website](https://ai4life.eurobioimaging.eu)
+[Hackathon Summary – AI4Life](https://ai4life.eurobioimaging.eu/hackathon-summary-bioimage-model-zoo-enhancements/)<br>
+[AI4Life Website](https://ai4life.eurobioimaging.eu)
 
 ### Highlights
 - Improved documentation and onboarding resources for BioImage.io.

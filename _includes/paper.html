@@ -1,0 +1,44 @@
+{% assign article = nil %}
+{% if latest and post.scholar_id %}
+  {% assign article = latest.scholar.articles | where: "id", post.scholar_id | first %}
+{% endif %}
+{% assign authors = post.authors | split: ', ' %}
+{% assign author_list = post.authors | escape | replace: 'Caterina Fuster-Barceló', '<strong>Caterina Fuster-Barceló</strong>' %}
+<article class="paper" data-type="{{ post.category | escape }}">
+  <div class="paper-image">
+    {% if post.image %}
+      <img src="{{ '/images/' | append: post.image | relative_url }}" alt="" loading="lazy"{% if post.image contains 'software/' %} class="project-mark"{% endif %}>
+    {% elsif post.diagram %}
+      {% include paper-diagram.html key=post.diagram %}
+    {% endif %}
+  </div>
+  <div>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    {% if authors.size > 4 %}
+      <details class="authors">
+        <summary>
+          {% if authors.first == site.name %}<strong>{{ site.name }}</strong> et al.
+          {% elsif authors.last == site.name %}{{ authors.first | escape }}, …, <strong>{{ site.name }}</strong>
+          {% elsif authors[1] == site.name %}{{ authors.first | escape }}, <strong>{{ site.name }}</strong> et al.
+          {% else %}{{ authors.first | escape }} et al.{% endif %}
+          <span>All {{ authors.size }} authors</span>
+        </summary>
+        <p>{{ author_list }}</p>
+      </details>
+    {% elsif post.authors %}
+      <p class="authors">{{ author_list }}</p>
+    {% endif %}
+    <p class="meta">
+      {% if post.venue %}{{ post.venue | replace: 'Learning Meaningful Representations of Life (LMRL) Workshop at ICLR 2026', 'LMRL Workshop at ICLR' | escape }}{% elsif post.paperurl contains 'arxiv' %}arXiv{% endif %}
+      {% if post.location and post.location != 'Online' %}, {{ post.location | escape }}{% endif %}
+      · {% if post.publication_year %}{{ post.publication_year }}{% else %}{{ post.date | date: '%Y' }}{% endif %}
+      · {{ post.category | replace: 'Peer-review Journals','Journal article' | replace: 'Preprints','Preprint' | replace: 'Conference Proceedings','Proceedings' | replace: 'Conference Abstracts','Abstract' | escape }}
+    </p>
+    <div class="paper-links">
+      {% if post.paperurl %}<a href="{{ post.paperurl | relative_url | escape }}">{% if post.category == "Conference Abstracts" %}Abstract{% elsif post.category == "Preprints" %}Preprint{% else %}Paper{% endif %} ↗</a>{% endif %}
+      {% if article %}
+        <a href="https://scholar.google.com/citations?view_op=view_citation&amp;user={{ latest.scholar.profile_id }}&amp;citation_for_view={{ latest.scholar.profile_id }}:{{ article.id }}" title="Google Scholar, {{ latest.date | date: '%d %B %Y' }}">{{ article.citations }} {% if article.citations == 1 %}citation{% else %}citations{% endif %}</a>
+      {% endif %}
+    </div>
+  </div>
+</article>

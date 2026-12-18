@@ -1,6 +1,9 @@
 ---
 title: "Are Vision Foundation Models Foundational for Electron Microscopy Image Segmentation?"
 collection: publications
+topic: "Microscopy & segmentation"
+image: research/mitochondria.jpg
+featured: true
 scholar_id: "roLk4NBRz8UC"
 category: "Conference Proceedings"
 permalink: /publication/2026-vfms-electron-microscopy
@@ -16,7 +19,7 @@ authors: "Caterina Fuster-Barceló, Virginie Uhlmann"
 **Final version**: [OpenReview](https://openreview.net/forum?id=BbaIt2S2mU&noteId=BbaIt2S2mU)  
 **Preprint**: [arXiv](https://arxiv.org/abs/2602.08505)  
 **Authors**: Caterina Fuster-Barceló, Virginie Uhlmann  
-**Presentations**: [ICLR 2026 LMRL Workshop (poster)]({{ '/talks/2026-ICLR-LMRL-Poster' | relative_url }}), [CBIAS 2026 (oral presentation, upcoming in November 2026)]({{ '/talks/2026-CBIAS-Talk' | relative_url }})  
+**Presentations**: [ICLR 2026 LMRL Workshop (poster)]({{ '/talks/2026-ICLR-LMRL-Poster' | relative_url }}), [CBIAS 2026 (oral presentation)]({{ '/talks/2026-CBIAS-Talk' | relative_url }})
 
 ### Abstract
 

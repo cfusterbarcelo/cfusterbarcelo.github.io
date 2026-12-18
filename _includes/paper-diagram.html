@@ -1,0 +1,88 @@
+{% comment %}Conceptual diagrams for papers without a project image. No measured data.{% endcomment %}
+<svg viewBox="0 0 120 80" width="120" height="80" fill="none" stroke="#4F5D75" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  {% case include.key %}
+  {% when "elektra" %}
+    <path d="M8 41h7l4-7 5 15 5-30 6 39 5-17h11"/>
+    <path d="M47 35l6 6-6 6"/>
+    <rect x="63" y="16" width="48" height="48" rx="4" fill="#CBD3E0" stroke="none"/>
+    <path d="M76 16v48m20-48v48" stroke="#7888A5" stroke-width="8" stroke-linecap="butt"/>
+    <path d="M86 16v48" stroke="#EF8354" stroke-width="8" stroke-linecap="butt"/>
+    <path d="M63 25h48M63 35h48M63 45h48M63 55h48" stroke="white" stroke-width="2"/>
+  {% when "caseib" %}
+    <path d="M33 40C19 25 12 38 19 50S45 66 50 51C55 35 40 14 28 14 14 14 6 32 14 43M27 27c-7-10-19 1-15 12 4 14 30 3 35-5"/>
+    <path d="M33 40c-8 9 2 17 10 12s4-16-3-15c-7 1-5 10 0 8" stroke="#EF8354" stroke-width="4"/>
+    <path d="M49 32l24-10M50 46l21 8" stroke="#7888A5" stroke-dasharray="3 4"/>
+    <circle cx="87" cy="39" r="22" fill="#CBD3E0"/>
+    <path d="M76 38c2-13 22-13 23-1s-6 7-11 13-14-1-12-12Z" fill="#EF8354" stroke="none"/>
+  {% when "notebooks" %}
+    <rect x="14" y="13" width="67" height="51" rx="5" fill="white"/>
+    <path d="M15 25h65M23 19h1m6 0h1M24 55h30" stroke="#7888A5"/>
+    <path d="M35 32l-8 7 8 7m13-14 8 7-8 7M44 31l-5 16"/>
+    <path d="M70 37l18-9 18 9v20l-18 10-18-10Z" fill="#EF8354"/>
+    <path d="M70 37l18 10 18-10M88 47v20m-9-35 18 10" stroke="white" stroke-width="2"/>
+  {% when "ppg-af" %}
+    <path d="M9 53c7 0 5-30 11-30s7 19 10 17 4-5 7 2 4 11 8 11 6-30 12-30 5 19 11 17"/>
+    <path d="M20 14v4m37-4v4M25 16h27" stroke="#7888A5"/>
+    <path d="M83 56V28l22-6v27M83 35l22-6" stroke-width="4" stroke="#EF8354"/>
+    <g fill="#EF8354" stroke="none"><ellipse cx="77" cy="57" rx="8" ry="6"/><ellipse cx="99" cy="50" rx="8" ry="6"/></g>
+  {% when "ppm" %}
+    <rect x="16" y="13" width="64" height="53" rx="4" fill="#CBD3E0"/>
+    <path d="M24 53c6 0 7-27 14-27s7 15 11 14 5-4 8 4 6 9 15 9"/>
+    <path d="M34 14v51M44 14v51" stroke="#EF8354" stroke-dasharray="3 4"/>
+    <circle cx="79" cy="34" r="19" fill="white" stroke-width="3"/>
+    <path d="M93 48l13 13" stroke-width="6"/>
+    <path d="M70 26h17m-17 8h17m-17 8h17" stroke="#7888A5" stroke-width="5"/>
+    <path d="M77 26h3m-3 8h3m2 8h3" stroke="#EF8354" stroke-width="5"/>
+  {% when "analysts" %}
+    <rect x="12" y="14" width="69" height="45" rx="5" fill="white"/>
+    <path d="M37 67h19m-9-8v8"/>
+    <g fill="#CBD3E0" stroke="#7888A5"><ellipse cx="32" cy="29" rx="10" ry="7"/><circle cx="59" cy="35" r="10"/><ellipse cx="37" cy="46" rx="8" ry="5"/></g>
+    <path d="M47 23h24v24H47Z" stroke="#EF8354" stroke-dasharray="4 4"/>
+    <circle cx="91" cy="36" r="10" fill="#EF8354" stroke="none"/>
+    <path d="M73 65a18 15 0 0 1 36 0Z" fill="#7888A5"/>
+  {% when "pias" %}
+    <path d="M60 14v51m-17 0h34M11 45l98 12" stroke-width="3"/>
+    <path d="M60 47l-10 18h20Z" fill="#7888A5"/>
+    <path d="M13 25l19-9 19 9-19 9Z" fill="#CBD3E0"/>
+    <path d="M20 29v8q12 7 24 0v-8m6-4v12"/>
+    <path d="M75 50V34l14-12 14 12v16Z" fill="#EF8354"/>
+    <path d="M70 38l19-16 19 16M86 50V40h7v10"/>
+  {% when "patient-id" %}
+    <rect x="16" y="14" width="88" height="52" rx="6" fill="white"/>
+    <circle cx="38" cy="33" r="8" fill="#7888A5" stroke="none"/>
+    <path d="M25 55a13 11 0 0 1 26 0Z" fill="#7888A5" stroke="none"/>
+    <path d="M59 40h6l4-7 5 13 5-21 6 30 5-15h7" stroke="#EF8354" stroke-width="3"/>
+  {% when "gamification" %}
+    <path d="M19 54h20V38h21V22h29" stroke="#7888A5" stroke-width="3" stroke-dasharray="3 5"/>
+    {% for point in (0..2) %}
+      <g transform="translate({{ point | times: 20 | plus: 19 }} {{ point | times: -16 | plus: 54 }})">
+        <circle r="10" fill="white"/><path d="M-5 0l4 4 6-8"/>
+      </g>
+    {% endfor %}
+    <path d="M90 13l6 12 13 2-10 10 3 14-12-7-13 7 3-14-10-10 14-2Z" fill="#EF8354" stroke="#EF8354"/>
+  {% when "stem" %}
+    <rect x="38" y="12" width="44" height="34" rx="4" fill="white"/>
+    <path d="M52 22l-7 7 7 7m16-14 7 7-7 7M62 21l-4 16" stroke="#EF8354"/>
+    <path d="M19 26v-5h12m70 5v-5H89M41 59h38m-31-6-7 6 7 6m24-12 7 6-7 6" stroke="#7888A5"/>
+    {% for x in (0..1) %}
+      <g transform="translate({{ x | times: 80 | plus: 20 }} 42)" fill="#7888A5" stroke="none">
+        <circle r="8"/><path d="M-12 22a12 11 0 0 1 24 0Z"/>
+      </g>
+    {% endfor %}
+  {% when "ai4life" %}
+    <path d="M23 18l74 44M23 62l74-44M16 40h88" stroke="#7888A5"/>
+    <g fill="white"><circle cx="23" cy="18" r="6"/><circle cx="23" cy="62" r="6"/><circle cx="97" cy="18" r="6"/><circle cx="97" cy="62" r="6"/><circle cx="16" cy="40" r="6"/><circle cx="104" cy="40" r="6"/></g>
+    <path d="M43 32c9-16 28-17 35-3s-2 30-16 32-27-13-19-29Z" fill="#CBD3E0"/>
+    <circle cx="60" cy="40" r="9" fill="#EF8354" stroke="none"/>
+  {% when "orehas" %}
+    {% for layer in (0..2) %}
+      <g transform="translate(0 {{ layer | times: -12 | plus: 52 }})">
+        <path d="M11 0l33-15L77 0 44 15Z" fill="#CBD3E0"/>
+        <ellipse cx="44" cy="0" rx="18" ry="8" fill="#7888A5" stroke="none"/>
+        <ellipse cx="53" cy="1" rx="5" ry="3" fill="#EF8354" stroke="none"/>
+      </g>
+    {% endfor %}
+    <path d="M59 29h32m-32 24h32" stroke="#EF8354" stroke-dasharray="2 5"/>
+    <path d="M91 29q18 5 14 15t-15 9q-10-5-8-13t9-11Z" fill="#EF8354" stroke="white"/>
+  {% endcase %}
+</svg>

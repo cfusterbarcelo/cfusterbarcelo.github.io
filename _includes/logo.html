@@ -1,0 +1,5 @@
+{% assign slug = include.tool.url | split: '/' | last %}
+{% assign logo = site.data.software_logos[slug] %}
+{% if logo %}
+  <span class="logo logo-{{ slug }}"><img src="{{ '/images/software/' | append: logo.file | relative_url }}" alt=""></span>
+{% endif %}

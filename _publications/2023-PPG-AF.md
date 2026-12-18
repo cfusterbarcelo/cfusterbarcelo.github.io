@@ -1,6 +1,8 @@
 ---
 title: "Unveiling Hidden Patterns: Harnessing the Power of Short PPG-Traces for Atrial Fibrillation Detection"
 collection: publications
+topic: "Biosignals & biometrics"
+diagram: ppg-af
 scholar_id: "2osOgNQ5qMEC"
 category: "Conference Proceedings"
 permalink: /publication/2023-ppg-af
@@ -16,7 +18,7 @@ authors: "Pedro Peris-López, Caterina Fuster-Barceló, Carmen Cámara, H. Marti
 
 ---
 
-### 🔍 Summary
+### Summary
 
 This study explores atrial fibrillation (AF) detection through short **photoplethysmography (PPG)** traces by drawing analogies with:
 - Cardiologists’ acoustic evaluation of cardiac rhythms
@@ -28,7 +30,7 @@ Using musical features extracted from PPG signals, the work compares:
 
 ---
 
-### 💡 Significance
+### Significance
 
 - Shows that **shortened PPG recordings** (instead of ECG) are **sufficient and reliable** for AF detection.
 - Competitive with FDA-approved ECG-based solutions, but **simpler, faster, and cheaper**.

@@ -10,10 +10,10 @@ date: 2026-03-18
 location: "Virtual"
 ---
 
-🎓 **Institution**: [EMBL-EBI Training](https://www.ebi.ac.uk/training/events/microscopy-data-analysis-2026/)  
-📘 **Course**: *Microscopy data analysis: machine learning and the BioImage Archive*  
-👩‍🏫 **Role**: Lecturer  
-🗓️ **Session**: 18 March 2026, 13:00-14:00 GMT  
+**Institution**: [EMBL-EBI Training](https://www.ebi.ac.uk/training/events/microscopy-data-analysis-2026/)<br>
+**Course**: *Microscopy data analysis: machine learning and the BioImage Archive*<br>
+**Role**: Lecturer<br>
+**Session**: 18 March 2026, 13:00-14:00 GMT<br>
 
 ---
 

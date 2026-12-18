@@ -1,6 +1,8 @@
 ---
 title: "The Crucial Role of Bioimage Analysts in Scientific Research and Publication"
 collection: publications
+topic: "Open science & reproducibility"
+diagram: analysts
 scholar_id: "Y0pCki6q_DkC"
 category: "Peer-review Journals"
 permalink: /publication/2024-bioimage-analysts
@@ -17,7 +19,7 @@ authors: "Beth A. Cimini, Peter Bankhead, Rocco D'Antuono, Elnaz Fazeli, Julia F
 
 ---
 
-### 🔍 Summary
+### Summary
 
 This *Perspective* article highlights the indispensable contributions of **bioimage analysts (BIAs)** to modern life sciences. Drawing from a Company of Biologists Workshop, the paper outlines the current landscape of BIA work, existing roadblocks, and practical strategies to:
 
@@ -28,24 +30,24 @@ This *Perspective* article highlights the indispensable contributions of **bioim
 
 ---
 
-### 👥 Authors (selected)
+### Authors (selected)
 
 Beth A. Cimini, Peter Bankhead, Julia Fernandez-Rodriguez,  
 **Caterina Fuster-Barceló**, Arrate Muñoz-Barrutia, Florian Jug, Stefania Marcotti, and others.
 
 ---
 
-### 🧭 Why It Matters
+### Why It Matters
 
 BIAs play a pivotal role in bridging wet lab biology with computational rigor. The paper advocates for systemic change in how institutions and journals **acknowledge, fund, and support** bioimage analysts—ultimately pushing for a culture shift in scientific research practices.
 
 ---
 
-### 📘 Publication Details
+### Publication Details
 
 - **Journal**: *Journal of Cell Science*  
 - **Volume / Issue**: 137(20)  
 - **Date**: October 15, 2024  
 - **DOI**: [10.1242/jcs.262322](https://doi.org/10.1242/jcs.262322)
 
-👉 [Read the full article](https://journals.biologists.com/jcs/article/137/20/jcs262322/362545)
+[Read the full article](https://journals.biologists.com/jcs/article/137/20/jcs262322/362545)

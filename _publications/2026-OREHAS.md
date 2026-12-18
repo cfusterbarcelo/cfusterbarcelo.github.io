@@ -1,6 +1,8 @@
 ---
 title: "OREHAS: A fully automated deep-learning pipeline for volumetric endolymphatic hydrops quantification in MRI"
 collection: publications
+topic: "Medical imaging"
+diagram: orehas
 scholar_id: "LkGwnXOMwfcC"
 category: "Preprints"
 permalink: /publication/2026-orehas
@@ -24,4 +26,4 @@ Trained with only 3 to 6 annotated slices per patient, OREHAS generalized effect
 
 These results show that reliable and reproducible endolymphatic hydrops quantification can be achieved from standard MRI using limited supervision, providing a robust basis for large-scale studies and clinically aligned volumetric analysis.
 
-👉 [Read full preprint on arXiv](https://arxiv.org/abs/2601.18368)
+[Read full preprint on arXiv](https://arxiv.org/abs/2601.18368)

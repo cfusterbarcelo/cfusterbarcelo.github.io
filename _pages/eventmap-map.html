@@ -3,8 +3,9 @@ layout: null
 permalink: /eventmap-embed/
 ---
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="utf-8">
   <title>Event map</title>
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.0-beta.2/leaflet.css" />
@@ -17,8 +18,7 @@ permalink: /eventmap-embed/
   <script src="{{ '/talkmap/leaflet_dist/leaflet.markercluster-src.js' | relative_url }}"></script>
 </head>
 <body>
-  <div id="map"></div>
-  <span>Markers are generated from the entries in <code>_events</code>.</span>
+  <div id="map"><a href="{{ '/events/' | relative_url }}" target="_top">View all events and locations</a></div>
   <script type="text/javascript">
     var addressPoints = [
       {% assign sorted_events = site.events | sort: "date" | reverse %}
@@ -44,6 +44,7 @@ permalink: /eventmap-embed/
       maxZoom: 18,
       attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012'
     });
+    document.getElementById('map').replaceChildren();
     var latlng = L.latLng(30, 10);
     var map = L.map('map', { center: latlng, zoom: 0.7, layers: [tiles] });
     var markers = L.markerClusterGroup({

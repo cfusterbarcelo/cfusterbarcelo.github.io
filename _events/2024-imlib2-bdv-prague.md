@@ -15,9 +15,9 @@ In April 2024, I took part in the **ImgLib2 and BigDataViewer Hackathon** held i
 
 My main contributions were on [**SAMJ**](https://github.com/segment-anything-models-java/SAMJ-IJ), a Segment Anything Model integration for ImageJ, and other foundational improvements to the Java image processing stack.
 
-🔗 [Event Page – CEITEC](https://www.ceitec.eu/imglib2-and-bigdataviewer-hackathon-prague/a4679)  
-🔗 [CEITEC](https://www.ceitec.eu)  
-🔗 [Chan Zuckerberg Initiative (CZI)](https://chanzuckerberg.com)
+[Event Page – CEITEC](https://www.ceitec.eu/imglib2-and-bigdataviewer-hackathon-prague/a4679)<br>
+[CEITEC](https://www.ceitec.eu)<br>
+[Chan Zuckerberg Initiative (CZI)](https://chanzuckerberg.com)
 
 ### Highlights
 - Integration of new interactive tools like **SAMJ** into ImageJ.

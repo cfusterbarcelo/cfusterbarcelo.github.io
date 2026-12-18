@@ -1,17 +1,8 @@
-<section class="publication-overview" aria-label="Publication overview">
-  <div class="publication-overview__main">
-    <div class="publication-overview__intro">
-      <p>Browse <strong>{{ site.publications.size }} {% if site.publications.size == 1 %}publication{% else %}publications{% endif %}</strong> on bioimage analysis, biomedical signal processing, and engineering education.</p>
-      <nav aria-label="Browse publications by type">
-        {% assign listed_categories = site.publications | map: "category" | uniq %}
-        {% for category in categories_order %}
-          {% if listed_categories contains category %}
-            <a href="#pub-{{ category | slugify }}">{{ category | replace: "Peer-review Journals", "Journal articles" | capitalize | escape }}</a>
-          {% endif %}
-        {% endfor %}
-      </nav>
-    </div>
-
+<details class="disclosure publication-details" id="citation-history">
+  <summary>
+    <span>Authorship &amp; citation history</span>
+    <small>Updated <time datetime="{{ latest.date }}">{{ latest.date | date: "%d %b %Y" }}</time></small>
+  </summary>
     {% assign annual = latest.scholar.annual %}
     <figure class="citation-trend">
       {% if annual.size > 0 %}
@@ -39,14 +30,6 @@
       {% endif %}
       <a class="citation-trend__source" href="{{ site.author.googlescholar | escape }}">{{ latest.scholar.all.citations }} {% if latest.scholar.all.citations == 1 %}citation{% else %}citations{% endif %} on Google Scholar</a>
     </figure>
-  </div>
-
-  <details class="publication-details">
-    <summary>
-      <span class="publication-details__toggle" aria-hidden="true"></span>
-      <span>Authorship and citation history</span>
-      <small>Updated <time datetime="{{ latest.date }}">{{ latest.date | date: "%d %b %Y" }}</time></small>
-    </summary>
     {% include publication-breakdown.html papers=latest.catalogue %}
     {% if snapshot_keys.size == 1 %}
       <dl class="publication-indices" aria-label="Google Scholar indices">
@@ -80,5 +63,4 @@
         </details>
       {% endfor %}
     {% endif %}
-  </details>
-</section>
+</details>

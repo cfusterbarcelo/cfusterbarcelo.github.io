@@ -1,24 +1,16 @@
 ---
 layout: default
 ---
-
-{% if page.header.overlay_color or page.header.overlay_image or page.header.image %}
-  {% include page__hero.html %}
+{% assign community_sections = site.data.navigation.community | map: "collection" %}
+{% if community_sections contains page.section %}
+  <nav class="tabs" aria-label="Teaching and outreach">
+    {% for item in site.data.navigation.community %}
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+    {% endfor %}
+  </nav>
 {% endif %}
-
-{% if page.url != "/" and site.breadcrumbs %}
-  {% unless paginator %}
-    {% include breadcrumbs.html %}
-  {% endunless %}
-{% endif %}
-
-<div id="main" role="main">
-  {% include sidebar.html %}
-
-  <div class="archive">
-    {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{{ page.title }}</h1>
-    {% endunless %}
-    {{ content }}
-  </div>
-</div>
+<header class="page-heading">
+  <h1>{{ page.title | escape }}</h1>
+  {% if page.intro %}<p>{{ page.intro }}</p>{% endif %}
+</header>
+{{ content }}

@@ -1,6 +1,8 @@
 ---
 title: "AI4Life Open Calls and Public Challenges: why, how, and what we have learned"
 collection: publications
+topic: "Open science & reproducibility"
+diagram: ai4life
 scholar_id: "5nxA0vEk-isC"
 category: "Preprints"
 permalink: /publication/2026-ai4life-open-calls
@@ -26,4 +28,4 @@ The paper highlights a recurring gap between available methods and practical ado
 
 Its main conclusion is that, for scientific AI in biology, the limiting factor is not the availability of models but the shared data, annotations, and infrastructure needed to make those models useful in practice.
 
-👉 [Read the bioRxiv preprint](https://www.biorxiv.org/content/10.64898/2026.07.21.739486v2.abstract)
+[Read the bioRxiv preprint](https://www.biorxiv.org/content/10.64898/2026.07.21.739486v2.abstract)

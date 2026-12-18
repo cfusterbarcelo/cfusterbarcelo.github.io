@@ -1,6 +1,8 @@
 ---
 title: "Bridging the Gap: Integrating Cutting-edge Techniques into Biological Imaging with deepImageJ"
 collection: publications
+topic: "Microscopy & segmentation"
+image: software/deepimagej.png
 scholar_id: "IjCSPb-OGe4C"
 category: "Peer-review Journals"
 permalink: /publication/2023-deepimagej
@@ -17,7 +19,7 @@ authors: "Caterina Fuster-Barceló, Carlos García López de Haro, Estibaliz Gó
 
 This work presents the latest developments in **deepImageJ**, a powerful and user-friendly **Fiji/ImageJ plugin** that enables researchers to apply **state-of-the-art deep learning models** for biological image analysis without writing code.
 
-### 🔍 Highlights:
+### Highlights:
 - **Multi-framework support** through the **Java Deep Learning Library (JDLL)**, enabling the execution of **TensorFlow**, **PyTorch**, and **ONNX** models within one environment.
 - Seamless handling of **3D image data**, **large-scale images**, and **multi-model pipelines**.
 - Real-world **case studies** that illustrate:
@@ -25,13 +27,13 @@ This work presents the latest developments in **deepImageJ**, a powerful and use
   2. 3D nuclei segmentation workflows  
   3. Large image segmentation performance
 
-### 💡 Why it matters:
+### Why it matters:
 By lowering the entry barrier for applying AI in microscopy, **deepImageJ** empowers **life scientists, clinicians, and analysts** to integrate AI into their workflows—no engineering background required. This bridges a critical gap between **deep learning model developers** and **experimental researchers**, fostering broader interdisciplinary collaboration.
 
 ---
 
 **Links**  
-🔗 [Biological Imaging Article](https://doi.org/10.1017/S2633903X24000114)  
-📄 [bioRxiv Preprint](https://www.biorxiv.org/content/10.1101/2024.01.12.575015v1)  
-🧠 [deepImageJ Plugin Overview](https://deepimagej.github.io/)  
-💻 [GitHub Repository](https://github.com/deepimagej/deepimagej)
+[Biological Imaging Article](https://doi.org/10.1017/S2633903X24000114)<br>
+[bioRxiv Preprint](https://www.biorxiv.org/content/10.1101/2024.01.12.575015v1)<br>
+[deepImageJ Plugin Overview](https://deepimagej.github.io/)<br>
+[GitHub Repository](https://github.com/deepimagej/deepimagej)

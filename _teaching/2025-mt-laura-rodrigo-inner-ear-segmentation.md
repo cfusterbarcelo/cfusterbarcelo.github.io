@@ -8,13 +8,13 @@ date: 2025-06-27
 location: "Madrid, Spain"
 ---
 
-🎓 **Program**: Master in Machine Learning for Health  
-🏫 **Institution**: Universidad Carlos III de Madrid  
-🤝 **In collaboration with**: Clínica Universidad de Navarra  
-👩‍🎓 **Student**: Laura Rodrigo Muñoz  
-📆 **Academic Year**: 2024/2025  
-📝 **Grade**: 10 / 10  
-🔗 **Related thesis**: [Claudia Castrillón Álvarez – Classification and Localization of Inner Ear Structures]({{ '/teaching/2025-mt-claudia-castrillon-inner-ear-classification' | relative_url }})
+**Program**: Master in Machine Learning for Health<br>
+**Institution**: Universidad Carlos III de Madrid<br>
+**In collaboration with**: Clínica Universidad de Navarra<br>
+**Student**: Laura Rodrigo Muñoz<br>
+**Academic Year**: 2024/2025<br>
+**Grade**: 10 / 10<br>
+**Related thesis**: [Claudia Castrillón Álvarez – Classification and Localization of Inner Ear Structures]({{ '/teaching/2025-mt-claudia-castrillon-inner-ear-classification' | relative_url }})
 
 ---
 
@@ -26,7 +26,7 @@ Using optimized 3D U-Net architectures, the system successfully segmented:
 
 These volumes were then used to automatically calculate the ELR. Various architectural enhancements and tuning strategies were explored to maximize generalization and performance.
 
-### 🧪 Highlights
+### Highlights
 - Evaluation metrics included Dice Similarity Coefficient and Sensitivity  
 - Achieved high segmentation accuracy with reproducible ELR estimation  
 - Built for full automation of current manual workflows in clinical diagnosis  

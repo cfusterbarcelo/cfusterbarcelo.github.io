@@ -1,6 +1,8 @@
 ---
 title: "ECG-Based Patient Identification: A Comprehensive Evaluation Across Health and Activity Conditions"
 collection: publications
+topic: "Biosignals & biometrics"
+diagram: patient-id
 scholar_id: "W7OEmFMy1HYC"
 category: "Peer-review Journals"
 permalink: /publication/2024-Patient-ID
@@ -18,7 +20,7 @@ authors: "Caterina Fuster-Barceló, Carmen Cámara, Pedro Peris-López"
 
 ---
 
-### 🧠 Abstract
+### Abstract
 
 Over the course of the past two decades, a substantial body of research has substantiated the viability of utilising cardiac signals as a biometric modality. This paper presents a novel approach for patient identification in healthcare systems using electrocardiogram signals. A convolutional neural network (CNN) is employed to classify users based on electrocardiomatrices, a specific type of image derived from ECG signals.
 
@@ -32,9 +34,9 @@ With an exceptionally low **False Acceptance Rate (FAR)** of 0.01% and **False R
 
 ---
 
-### 🔍 Keywords
+### Keywords
 Medical services, Biometrics, Electrocardiography, Databases, Accuracy, Object recognition, Artificial Intelligence, Health, Patient Identification
 
 ---
 
-📄 [Full Text on IEEE Xplore](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10804759&isnumber=6514899)
+[Full Text on IEEE Xplore](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10804759&isnumber=6514899)

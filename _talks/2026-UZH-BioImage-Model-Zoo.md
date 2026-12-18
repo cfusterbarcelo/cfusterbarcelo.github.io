@@ -12,4 +12,4 @@ On 22 May 2026, I gave an online talk on **BioImage Model Zoo** as part of the [
 
 The talk introduced the [BioImage Model Zoo](https://bioimage.io), a community-driven platform for sharing and reusing AI models for bioimage analysis, with a focus on interoperability, accessibility, and practical adoption by imaging researchers.
 
-📁 **Slides**: [Zenodo record (10.5281/zenodo.20343800)](https://zenodo.org/records/20343800)
+**Slides**: [Zenodo record (10.5281/zenodo.20343800)](https://zenodo.org/records/20343800)

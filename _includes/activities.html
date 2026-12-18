@@ -1,0 +1,32 @@
+{% assign records = site[page.section] | sort: 'date' | reverse %}
+{% if page.section == 'teaching' %}
+  {% assign groups = records | group_by: "type" %}
+  {% assign order = "Training course,Master course,Master Thesis,Bachelor Thesis,Mentoring" | split: "," %}
+  {% assign names = groups | map: "name" %}
+  {% assign names = order | concat: names | uniq %}
+{% else %}
+  {% assign groups = records | group_by_exp: "record", "record.date | date: '%Y'" %}
+  {% assign names = groups | map: "name" %}
+{% endif %}
+<div class="activities" data-catalogue>
+  {% include filters.html items=records field="type" label=page.section placeholder="Search title, venue or location" %}
+  {% assign visible = 0 %}
+  {% for name in names %}
+    {% assign group = groups | where: "name", name | first %}
+    {% if group.items.size > 0 %}
+      <details class="disclosure" data-group{% if visible < 3 %} open{% endif %}>
+        <summary>
+          <h2>{{ name | replace: 'Training course', 'Training courses' | replace: 'Master course', 'Master’s courses' | replace: 'Master Thesis', 'Master’s theses' | replace: 'Bachelor Thesis', 'Bachelor’s theses' | escape }}</h2>
+          <span data-count>{{ group.items.size }}</span>
+        </summary>
+        {% for record in group.items %}
+          {% include activity.html item=record %}
+        {% endfor %}
+      </details>
+      {% assign visible = visible | plus: group.items.size %}
+    {% endif %}
+  {% endfor %}
+  {% if page.map %}
+    <a class="arrow map-link" href="{{ '/' | append: page.map | append: '.html' | relative_url }}">View {{ page.section }} on a map</a>
+  {% endif %}
+</div>

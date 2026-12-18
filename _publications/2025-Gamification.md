@@ -1,6 +1,8 @@
 ---
 title: "The impact of gamification on learning outcomes: experiences from a Biomedical Engineering course"
 collection: publications
+topic: "Education & academic life"
+diagram: gamification
 scholar_id: "ufrVoPGSRksC"
 category: "Preprints"
 permalink: /publication/2025-gamification-biomedical-engineering
@@ -24,4 +26,4 @@ Results show that digital platforms supported accountability, improved the quali
 
 Despite technical adoption challenges and the need for instructor guidance, the study presents a replicable model for active and transparent learning environments in science and technology education.
 
-👉 [Read full preprint on arXiv](https://arxiv.org/abs/2509.06126)
+[Read full preprint on arXiv](https://arxiv.org/abs/2509.06126)

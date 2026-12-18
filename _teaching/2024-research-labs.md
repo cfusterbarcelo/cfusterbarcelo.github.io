@@ -8,11 +8,11 @@ date: 2024-07-20
 location: "Madrid, Spain"
 ---
 
-🌍 **Program**: [C3IS Research Labs – International Summer Research Experience](https://www.uc3m.es/C3IS/research-labs)  
-🏫 **Institution**: Universidad Carlos III de Madrid  
-👩‍🔬 **Students Mentored**: 2 undergraduate students from U.S. universities  
-📆 **Duration**: 8 weeks (Summer 2024)  
-🧪 **Topic**: Bioimage Analysis and Biomedical AI  
+**Program**: [C3IS Research Labs – International Summer Research Experience](https://www.uc3m.es/C3IS/research-labs)<br>
+**Institution**: Universidad Carlos III de Madrid<br>
+**Students Mentored**: 2 undergraduate students from U.S. universities<br>
+**Duration**: 8 weeks (Summer 2024)<br>
+**Topic**: Bioimage Analysis and Biomedical AI<br>
 
 ---
 
@@ -23,7 +23,7 @@ Throughout the 8-week program, I guided their hands-on training in:
 - Use of Fiji/ImageJ, deepImageJ, and Python-based workflows
 - Data curation and preprocessing in real imaging datasets
 
-### 🌟 Highlights
+### Highlights
 - Helped the students navigate research for the first time in an international setting
 - Designed a mini-project workflow tailored to their background and goals
 - Encouraged independent exploration while supporting their technical growth

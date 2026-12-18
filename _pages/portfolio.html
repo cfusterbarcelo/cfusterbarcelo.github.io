@@ -1,28 +1,17 @@
 ---
 layout: archive
-title: "Writing & Outreach"
+title: Writing & outreach
+section: portfolio
 permalink: /writing-outreach/
-excerpt: "Writing, outreach, and community resources."
-author_profile: true
+excerpt: "Articles, community reports and resources for researchers."
 redirect_from:
   - /portfolio/
 ---
-
-{% include base_path %}
-
-{% assign categories = "Outreach articles,Community writing,Technical/tutorial writing,Other resources" | split: "," %}
-{% for category in categories %}
-  {% assign posts_in_category = site.portfolio | where: "category", category %}
-  {% if posts_in_category.size > 0 %}
-    <h2 class="section-title">{{ category }}</h2>
-    {% assign sorted_posts = posts_in_category | sort: "title" %}
-    {% for post in sorted_posts %}
-      <div class="pub-entry">
-        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        {% if post.excerpt %}
-          <div class="description">{{ post.excerpt }}</div>
-        {% endif %}
-      </div>
-    {% endfor %}
-  {% endif %}
+{% assign posts = site.portfolio | sort: "category" %}
+{% for post in posts %}
+  <article class="writing">
+    <p class="eyebrow">{{ post.category }}</p>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    <p>{{ post.excerpt | escape }}</p>
+  </article>
 {% endfor %}

@@ -1,6 +1,8 @@
 ---
 title: "ELEKTRA: ELEKTRokardiomatrix Application to Biometric Identification with Convolutional Neural Networks"
 collection: publications
+topic: "Biosignals & biometrics"
+diagram: elektra
 scholar_id: "u5HHmVD_uO8C"
 category: "Peer-review Journals"
 permalink: /publication/2022-elektra
@@ -20,4 +22,4 @@ Our method uses a simple Convolutional Neural Network (CNN) — just one convolu
 
 This lightweight solution delivers **high performance with low computational cost**. It shows strong potential as a secure and efficient biometric identification system.
 
-🔗 [Read the full article](https://doi.org/10.1016/j.neucom.2022.07.059)
+[Read the full article](https://doi.org/10.1016/j.neucom.2022.07.059)

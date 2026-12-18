@@ -17,7 +17,7 @@ The presentation introduced the AI4Life approach to user-centred bioimage analys
 - Practical workflows for denoising, segmentation, and tracking
 - A use case involving Cellpose retraining, model export, and TrackMate-based analysis
 
-📁 **Slides & Materials**: [Zenodo (10.5281/zenodo.17301112)](https://zenodo.org/records/17301112)  
-💻 **Use case repository**: [AI4Life Open Call use case](https://github.com/ai4life-opencalls/oc-1-project-11/tree/main)
+**Slides & Materials**: [Zenodo (10.5281/zenodo.17301112)](https://zenodo.org/records/17301112)<br>
+**Use case repository**: [AI4Life Open Call use case](https://github.com/ai4life-opencalls/oc-1-project-11/tree/main)
 
 The materials also link the dataset used in the presentation through the [BioImage Archive](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD1377) and the corresponding [BioImage Model Zoo entry](https://bioimage.io/#/artifacts/happy-elephant).

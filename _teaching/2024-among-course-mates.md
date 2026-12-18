@@ -8,10 +8,10 @@ date: 2024-05-15
 location: "Madrid, Spain"
 ---
 
-🧑‍🏫 **Program**: [Among Coursemates](https://www.uc3m.es/studentsupport/among-coursemates)  
-🏫 **Institution**: Universidad Carlos III de Madrid  
-👥 **Tutored Students**: 4 second-year students mentoring first-year peers  
-📅 **Academic Year**: 2024/2025  
+**Program**: [Among Coursemates](https://www.uc3m.es/studentsupport/among-coursemates)<br>
+**Institution**: Universidad Carlos III de Madrid<br>
+**Tutored Students**: 4 second-year students mentoring first-year peers<br>
+**Academic Year**: 2024/2025<br>
 
 ---
 
@@ -21,7 +21,7 @@ In this role, I tutored 4 second-year students from Biomedical Engineering who w
 
 It was inspiring to see their motivation and resilience as they took on the challenge of supporting others while still growing as students themselves.
 
-### 🌟 Reflections
+### Reflections
 - Fostered empathy and active listening skills through weekly check-ins
 - Built confidence in communication and leadership for the mentees
 - Contributed to a stronger, more collaborative learning environment within the department

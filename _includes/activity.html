@@ -1,0 +1,17 @@
+{% assign activity = include.item %}
+<article class="activity" data-type="{{ activity.type | escape }}" data-venue="{{ activity.venue | escape }}">
+  <time datetime="{{ activity.date | date: '%F' }}">{% if page.map %}{{ activity.date | date: "%-d %b" }}{% else %}{{ activity.date | date: "%b %Y" }}{% endif %}</time>
+  <div>
+    <h3><a href="{{ activity.url | relative_url }}">{{ activity.title | escape }}</a></h3>
+    <p class="meta">
+      {% if page.section == 'teaching' %}
+        {{ activity.venue | escape }}
+      {% else %}
+        {{ activity.type | escape }}
+        {% if activity.venue and activity.venue != activity.title and activity.collection != 'events' %} · {{ activity.venue | escape }}{% endif %}
+      {% endif %}
+      {% if activity.role %} · {{ activity.role | escape }}{% endif %}
+      {% if activity.location %} · {{ activity.location | escape }}{% endif %}
+    </p>
+  </div>
+</article>

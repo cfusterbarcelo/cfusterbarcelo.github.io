@@ -1,6 +1,9 @@
 ---
 title: "DL4MicEverywhere: Deep learning for microscopy made flexible, shareable, and reproducible"
 collection: publications
+topic: "Open science & reproducibility"
+diagram: notebooks
+publication_year: '2024'
 category: "Peer-review Journals"
 permalink: /publication/2023-dl4miceverywhere
 excerpt: "Making deep learning in microscopy truly portable and reproducible across environments."
@@ -17,7 +20,7 @@ authors: "Iván Hidalgo-Cenalmor, Joanna W. Pylvänäinen, Mariana G. Ferreira, 
 
 ---
 
-### 🚀 Summary
+### Summary
 
 **DL4MicEverywhere** expands upon ZeroCostDL4Mic, making deep learning methods for microscopy:
 - **More flexible**: usable across diverse environments via Dockerized Jupyter Notebooks
@@ -26,7 +29,7 @@ authors: "Iván Hidalgo-Cenalmor, Joanna W. Pylvänäinen, Mariana G. Ferreira, 
 
 ---
 
-### 🔬 Why it matters
+### Why it matters
 
 Many researchers lack the infrastructure or skills to deploy advanced deep learning models. **DL4MicEverywhere** solves this by bundling tools and code inside portable environments, allowing scientists to run training and inference with minimal configuration.
 

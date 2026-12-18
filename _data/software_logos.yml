@@ -1,0 +1,14 @@
+# Keyed by the last component of each software permalink.
+# See images/software/credits.txt for the original artwork and licenses.
+deepimagej:
+  file: deepimagej.png
+  source: https://github.com/bioimage-io/use-cases/blob/4773ab7028619c7500f2b8ca162bab5755c08eb1/figures/00_icons_et_al/diji-logo.png
+samj:
+  file: samj.png
+  source: https://github.com/segment-anything-models-java/SAMJ-BDV/blob/main/src/main/resources/bdv/interactive/gui/SAMJ_logo.png
+bioimage-model-zoo:
+  file: bioimage-io.png
+  source: https://github.com/bioimage-io/use-cases/blob/4773ab7028619c7500f2b8ca162bab5755c08eb1/figures/00_icons_et_al/modelzoo-logo.png
+bioimageio-chatbot:
+  file: bioimage-io.png
+  source: https://github.com/bioimage-io/bioimageio-chatbot/blob/main/bioimageio_chatbot/static/index.html

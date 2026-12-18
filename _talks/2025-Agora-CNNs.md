@@ -13,23 +13,23 @@ In April 2025, together with my master's students **Claudia Castrillón-Álvarez
 
 The session included:
 
-- 📊 **30-minute theory talk** on:
+- **30-minute theory talk** on:
   - CNN building blocks (convolutions, pooling, activations, batch norm)
   - Architectures: ResNet, U-Net, YOLO
   - Transfer learning and fine-tuning
   - Evaluation metrics (accuracy, F1, mAP, Dice, IoU)
 
-- 🧪 **Hands-on Jupyter Notebook** covering:
+- **Hands-on Jupyter Notebook** covering:
   - Classification with custom CNNs and pretrained ResNet
   - Object detection with YOLOv8
   - Segmentation with U-Net and MONAI UNet
   - Tailored loss functions and evaluation strategies
 
-🧠 **Datasets Used**:
+**Datasets Used**:
 - Brain Cancer - MRI Dataset (Kaggle)
 - Brain Tumor Detection Dataset (Ultralytics)
 - Pancreatic Stem Cells Dataset (Cell Tracking Challenge)
 
-📁 **Materials**: [Zenodo (10.5281/zenodo.15276042)](https://zenodo.org/records/15276042)
+**Materials**: [Zenodo (10.5281/zenodo.15276042)](https://zenodo.org/records/15276042)
 
 This session aimed to give students an integrated perspective on how CNNs are used across classification, detection, and segmentation tasks.

@@ -1,6 +1,8 @@
 ---
 title: "Scaffolding Collaborative Learning in STEM: A Two-Year Evaluation of a Tool-Integrated Project-Based Methodology"
 collection: publications
+topic: "Education & academic life"
+diagram: stem
 scholar_id: "WF5omc3nYNoC"
 category: "Preprints"
 permalink: /publication/2025-scaffolding-stem
@@ -24,4 +26,4 @@ Compared to a pre-intervention cohort, the two implementation years showed incre
 
 These findings highlight the potential of integrating tool-supported collaboration and structured evaluation mechanisms to enhance both learning outcomes and equity in STEM education.
 
-👉 [Read full preprint on arXiv](https://arxiv.org/abs/2509.02355)
+[Read full preprint on arXiv](https://arxiv.org/abs/2509.02355)

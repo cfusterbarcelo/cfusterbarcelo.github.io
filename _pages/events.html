@@ -1,58 +1,9 @@
 ---
 layout: archive
-title: "Events"
+title: Events
+section: events
 permalink: /events/
-excerpt: "Conferences, workshops, hackathons, and community events."
-author_profile: true
+excerpt: "Conferences, workshops and hackathons I have helped organise or attended."
+map: eventmap
 ---
-
-{% include base_path %}
-
-<!-- Conferences -->
-<h2 class="section-title">Conferences</h2>
-{% assign conf = site.events | where: "type", "Conference" | sort: "date" | reverse %}
-{% for post in conf %}
-  <div class="event-entry">
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span class="year-badge">{{ post.date | date: "%Y" }}</span>
-    {% if post.role %}
-      <span class="role-badge">{{ post.role }}</span>
-    {% endif %}
-    <div class="meta">{{ post.venue }} — {{ post.location }}</div>
-  </div>
-{% endfor %}
-
-<!-- Workshops -->
-<h2 class="section-title">Workshops</h2>
-{% assign ws = site.events | where: "type", "Workshop" | sort: "date" | reverse %}
-{% for post in ws %}
-  <div class="event-entry">
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span class="year-badge">{{ post.date | date: "%Y" }}</span>
-    {% if post.role %}
-      <span class="role-badge">{{ post.role }}</span>
-    {% endif %}
-    <div class="meta">{{ post.venue }} — {{ post.location }}</div>
-  </div>
-{% endfor %}
-
-<!-- Hackathons -->
-<h2 class="section-title">Hackathons</h2>
-{% assign hack = site.events | where: "type", "Hackathon" | sort: "date" | reverse %}
-{% for post in hack %}
-  <div class="event-entry">
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span class="year-badge">{{ post.date | date: "%Y" }}</span>
-    {% if post.role %}
-      <span class="role-badge">{{ post.role }}</span>
-    {% endif %}
-    <div class="meta">{{ post.venue }} — {{ post.location }}</div>
-  </div>
-{% endfor %}
-
-<details class="talk-map-toggle">
-  <summary>Show event map</summary>
-  <iframe src="{{ '/eventmap-embed/' | relative_url }}" class="talks-map" loading="lazy" title="Map of events"></iframe>
-</details>
-
-<p class="talk-map-link"><a href="{{ '/eventmap.html' | relative_url }}">Open the full event map</a>.</p>
+{% include activities.html %}

@@ -8,11 +8,11 @@ date: 2026-06-18
 location: "Ashburn, Virginia, USA"
 ---
 
-🎓 **Institution**: [Janelia Research Campus (HHMI)](https://www.janelia.org/)  
-📘 **Course**: [DL@Janelia 2026](https://dl-janelia.github.io/2026/about/)  
-👩‍🏫 **Role**: Teaching Assistant  
-🗓️ **Dates**: 4-18 June 2026  
-💻 **Exercises repository**: [DL-Janelia-2026](https://github.com/dl-janelia/DL-Janelia-2026)
+**Institution**: [Janelia Research Campus (HHMI)](https://www.janelia.org/)<br>
+**Course**: [DL@Janelia 2026](https://dl-janelia.github.io/2026/about/)<br>
+**Role**: Teaching Assistant<br>
+**Dates**: 4-18 June 2026<br>
+**Exercises repository**: [DL-Janelia-2026](https://github.com/dl-janelia/DL-Janelia-2026)
 
 ---
 

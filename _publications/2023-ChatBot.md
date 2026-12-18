@@ -1,6 +1,8 @@
 ---
 title: "BioImage.IO Chatbot: A Community-Driven AI Assistant for Integrative Computational Bioimaging"
 collection: publications
+topic: "Open science & reproducibility"
+image: software/bioimage-io.png
 scholar_id: "qjMakFHDy7sC"
 category: "Peer-review Journals"
 permalink: /publication/2023-chatbot
@@ -35,7 +37,7 @@ It transforms how biologists, analysts, and developers navigate the world of com
 ---
 
 **Links**  
-🔗 [Nature Methods Article](https://www.nature.com/articles/s41592-024-02370-y)  
-📄 [arXiv Preprint](https://doi.org/10.48550/arXiv.2310.18351)  
-📦 [Zenodo Record](https://doi.org/10.5281/zenodo.10032227)  
-💻 [GitHub Repository](https://github.com/bioimage-io/bioimageio-chatbot)
+[Nature Methods Article](https://www.nature.com/articles/s41592-024-02370-y)<br>
+[arXiv Preprint](https://doi.org/10.48550/arXiv.2310.18351)<br>
+[Zenodo Record](https://doi.org/10.5281/zenodo.10032227)<br>
+[GitHub Repository](https://github.com/bioimage-io/bioimageio-chatbot)

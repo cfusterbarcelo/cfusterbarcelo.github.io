@@ -9,7 +9,7 @@ location: "Universidad Carlos III de Madrid, Spain"
 map_location: "Leganés, Spain"
 lang: "es"
 ---
-### 🇪🇸 Español
+### Español
 
 En marzo de 2025 ofrecí una charla titulada **"Desinformación y Antenas de Telecomunicación: Cómo Combatir el Miedo con Ciencia"**, organizada en el marco de los *Community Talks* de [T3chFest](https://t3chfest.uc3m.es/2025/).
 
@@ -22,11 +22,11 @@ Hablamos de:
 - Por qué no hay evidencia científica de que el 5G sea peligroso
 - Estrategias para enfrentar la desinformación con rigor y empatía
 
-📁 **Materiales disponibles**: [Zenodo (10.5281/zenodo.15016466)](https://zenodo.org/records/15016466)
+**Materiales disponibles**: [Zenodo (10.5281/zenodo.15016466)](https://zenodo.org/records/15016466)
 
 Esta charla busca empoderar a la ciudadanía con conocimiento científico, ayudar a distinguir entre mitos y hechos, y promover decisiones informadas libres de miedo injustificado.
 
-### 🇬🇧 English
+### English
 
 In March 2025, I gave a talk titled **"Misinformation and Telecom Antennas: Fighting Fear with Science"** as part of the *Community Talks* program by [T3chFest](https://t3chfest.uc3m.es/2025/).
 
@@ -39,6 +39,6 @@ Topics included:
 - Why there's no scientific evidence that 5G is dangerous  
 - How to respond to misinformation with empathy and facts  
 
-📁 **Slides and materials**: [Zenodo (10.5281/zenodo.15016466)](https://zenodo.org/records/15016466)
+**Slides and materials**: [Zenodo (10.5281/zenodo.15016466)](https://zenodo.org/records/15016466)
 
 This talk aimed to empower the public with accessible scientific knowledge, debunk myths, and encourage informed decisions free from irrational fear.

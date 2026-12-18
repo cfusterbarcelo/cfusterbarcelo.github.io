@@ -15,7 +15,7 @@ In February 2023, I participated in the **Accessibility of Deep Learning Models 
 
 The hackathon was organized as part of the [AI4Life](https://ai4life.eurobioimaging.eu) project and focused on integrating state-of-the-art deep learning tools into platforms like ImageJ/Fiji, used widely in life science research.
 
-🔗 [Hackathon Summary – AI4Life](https://ai4life.eurobioimaging.eu/hackathon-deep-learning-in-java/)
+[Hackathon Summary – AI4Life](https://ai4life.eurobioimaging.eu/hackathon-deep-learning-in-java/)
 
 ### Highlights
 - Collaborative development of tools to bridge Python-trained models with Java ecosystems.

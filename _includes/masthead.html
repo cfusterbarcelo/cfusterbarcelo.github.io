@@ -1,23 +1,26 @@
-{% include base_path %}
-
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+{% assign current_section = page.section | default: page.collection %}
+{% assign community_sections = site.data.navigation.community | map: "collection" %}
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.name }}, home">
+      <img src="{{ '/images/mark.svg' | relative_url }}" width="39" height="39" alt="">{% if page.url == '/' %}CFB{% else %}<span class="byline">{{ site.name | replace: '-', '‑' }}</span>{% endif %}
+    </a>
+    <button class="menu-button" aria-expanded="false" aria-controls="primary" type="button">Menu <span aria-hidden="true"></span></button>
+    <nav id="primary" aria-label="Main">
+      {% for link in site.data.navigation.main %}
+        {% if link.menu %}
+          <details class="nav-group">
+            <summary{% if community_sections contains current_section %} class="active"{% endif %}>{{ link.title | escape }}</summary>
+            <div class="dropdown">
+              {% for item in site.data.navigation[link.menu] %}
+                <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif current_section == item.collection %} class="active"{% endif %}>{{ item.title | escape }}</a>
+              {% endfor %}
+            </div>
+          </details>
+        {% else %}
+          <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% elsif link.collection and link.collection == current_section %} class="active"{% elsif link.url == '/cv/' and page.url contains '/cv/' %} class="active"{% endif %}>{{ link.title }}</a>
+        {% endif %}
+      {% endfor %}
+    </nav>
   </div>
-</div>
+</header>

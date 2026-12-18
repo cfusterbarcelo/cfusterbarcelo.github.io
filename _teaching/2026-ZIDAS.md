@@ -8,10 +8,10 @@ date: 2026-07-05
 location: "EPFL, Lausanne, Switzerland"
 ---
 
-🎓 **Institution**: [ZIDAS](https://2026.zidas.org)  
-📘 **Course**: Zurich Image and Data Analysis School (ZIDAS) 2026  
-👩‍🏫 **Role**: Teaching Assistant, Python day  
-🗓️ **Dates**: 5-10 July 2026  
+**Institution**: [ZIDAS](https://2026.zidas.org)<br>
+**Course**: Zurich Image and Data Analysis School (ZIDAS) 2026<br>
+**Role**: Teaching Assistant, Python day<br>
+**Dates**: 5-10 July 2026<br>
 
 ---
 

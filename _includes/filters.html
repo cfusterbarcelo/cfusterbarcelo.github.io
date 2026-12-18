@@ -1,0 +1,14 @@
+{% assign choices = include.items | map: include.field | uniq | sort %}
+<div class="filters js-only" role="search" aria-label="Filter {{ include.label }}">
+  <input type="search" aria-label="{{ include.placeholder }}" placeholder="{{ include.placeholder }}" autocomplete="off">
+  <select aria-label="Filter {{ include.label }} by type">
+    <option value="">All types</option>
+    {% for choice in choices %}
+      <option value="{{ choice | escape }}">{{ choice | replace: 'Peer-review Journals','Journal articles' | replace: 'Conference Proceedings','Conference proceedings' | replace: 'Conference Abstracts','Conference abstracts' | escape }}</option>
+    {% endfor %}
+  </select>
+</div>
+<div class="result-meta js-only">
+  <span role="status" aria-live="polite"></span>
+  <button type="button" hidden>Clear filters</button>
+</div>

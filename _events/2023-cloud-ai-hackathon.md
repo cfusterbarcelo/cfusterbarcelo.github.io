@@ -15,7 +15,7 @@ In June 2023, I participated in the **Hackathon on Web and Cloud Infrastructure 
 
 The hackathon brought together engineers, researchers, and infrastructure experts to address key challenges in bioimage analysis workflows powered by AI, with an emphasis on reproducibility, interoperability, and scalability.
 
-🔗 [Event Page – SciLifeLab](https://www.scilifelab.se/event/hackathon-on-cloud-based-and-ai-powered-bioimage-analysis/)
+[Event Page – SciLifeLab](https://www.scilifelab.se/event/hackathon-on-cloud-based-and-ai-powered-bioimage-analysis/)
 
 ### Highlights
 - Design and testing of scalable workflows for AI-powered image analysis in the cloud.

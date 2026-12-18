@@ -21,7 +21,7 @@ My talk introduced participants to deep learning concepts and tools tailored for
 
 We also conducted hands-on exercises using [SAMJ](https://github.com/segment-anything-models-java/SAMJ) to annotate biological images efficiently, supported by curated datasets and workflows.
 
-📁 **Slides & Materials**: [Zenodo (10.5281/zenodo.15395889)](https://zenodo.org/records/15395889)  
-💻 **GitHub Exercises**: [Pasteur-BioImage-Analysis-Course-2025](https://github.com/Image-Analysis-Hub/Pasteur-BioImage-Analysis-Course-2025)
+**Slides & Materials**: [Zenodo (10.5281/zenodo.15395889)](https://zenodo.org/records/15395889)<br>
+**GitHub Exercises**: [Pasteur-BioImage-Analysis-Course-2025](https://github.com/Image-Analysis-Hub/Pasteur-BioImage-Analysis-Course-2025)
 
 Special thanks to Carlos Javier García-López-de-Haro for his support and contributions to the course content.

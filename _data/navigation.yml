@@ -1,22 +1,27 @@
-# main links links
 main:
-  - title: "CV"
-    url: /cv/
-    
-  - title: "Publications"
+  - title: About
+    url: /
+  - title: Publications
     url: /publications/
-
-  - title: "Software & Resources"
+    collection: publications
+  - title: Software
     url: /software/
+    collection: software
+  - title: Teaching & outreach
+    menu: community
+  - title: CV
+    url: /cv/
 
-  - title: "Talks"
-    url: /talks/ 
-
-  - title: "Teaching"
-    url: /teaching/ 
-
-  - title: "Events"
+community:
+  - title: Teaching & mentoring
+    url: /teaching/
+    collection: teaching
+  - title: Talks & posters
+    url: /talks/
+    collection: talks
+  - title: Events
     url: /events/
-    
-  - title: "Writing & Outreach"
+    collection: events
+  - title: Writing & outreach
     url: /writing-outreach/
+    collection: portfolio

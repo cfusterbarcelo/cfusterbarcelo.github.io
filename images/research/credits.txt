@@ -1,0 +1,17 @@
+Mitochondria • Annotated electron microscopy image from Caterina Fuster-Barceló’s
+CBIAS 2026 presentation, “When do vision foundation models transfer across
+microscopy datasets?”, slide 2, first panel (Lucchi++).
+
+Drosophila • Image from the assessed workflow in the 2026 CBIAS poster by
+M. Ambroset, C. A. Valades Cruz, L. B. Tonfack, R. D’Antuono and C. Fuster-Barceló.
+Source workflow: Gehrels et al. (2023), https://doi.org/10.1073/pnas.2214205120
+https://github.com/HiBandan/modelTissueFlow
+
+Interactive annotation • SAMJ-IJ developers. ImageJ Blobs sample from the
+multi-region example, cropped to the image area. Apache 2.0, see
+../software/credits.txt for the license.
+https://github.com/segment-anything-models-java/SAMJ-IJ/blob/abf352d8803d0c5d8b75e05db12362a44de8db49/images/NOT-only-return-largest-roi.png
+https://imagej.net/ij/source/tests/data/blobs.gif
+
+The small diagrams alongside other publications illustrate the topics.
+They are schematics and contain no experimental measurements.

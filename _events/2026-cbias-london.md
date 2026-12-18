@@ -11,7 +11,7 @@ role: "Oral presenter and poster presenter"
 layout: single
 ---
 
-On 23–24 November 2026, I will attend the [**Crick BioImage Analysis Symposium (CBIAS) 2026**](https://www.crick.ac.uk/whats-on/crick-bioimage-analysis-symposium-2026) at the **Francis Crick Institute** in **London, UK**, where two of my abstracts have been accepted:
+The [**Crick BioImage Analysis Symposium (CBIAS) 2026**](https://www.crick.ac.uk/whats-on/crick-bioimage-analysis-symposium-2026) took place on 23–24 November at the **Francis Crick Institute** in **London, UK**. The organisers accepted two of my abstracts.
 
 - **Oral presentation (15 min)**: [When do vision foundation models transfer to microscopy and when do they fail?]({{ '/talks/2026-CBIAS-Talk' | relative_url }})
   - Related paper: [Are Vision Foundation Models Foundational for Electron Microscopy Image Segmentation?]({{ '/publication/2026-vfms-electron-microscopy' | relative_url }})

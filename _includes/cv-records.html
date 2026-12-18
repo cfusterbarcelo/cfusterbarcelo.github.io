@@ -1,0 +1,32 @@
+{% assign cv_sections = site.data.navigation.main | concat: site.data.navigation.community %}
+{% for section in cv_sections %}
+  {% if section.collection %}
+    {% assign items = site[section.collection] %}
+    {% if section.collection == 'software' %}
+      {% assign items = items | sort: 'order' %}
+    {% elsif section.collection == 'portfolio' %}
+      {% assign items = items | sort: 'title' %}
+    {% else %}
+      {% assign items = items | sort: 'date' | reverse %}
+    {% endif %}
+    <section class="cv-list" id="{{ section.collection }}">
+      <h2><a href="{{ section.url | relative_url }}">{{ section.title | escape }}</a></h2>
+      <ol>
+        {% for item in items %}
+          <li>
+            <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+            <div class="meta">
+              {% if item.date and section.collection != "software" and section.collection != "portfolio" %}
+                {% if item.publication_year %}{{ item.publication_year }}{% else %}{{ item.date | date: "%Y" }}{% endif %} ·
+              {% endif %}
+              {{ item.venue | default: item.type | default: item.category | escape }}
+              {% if item.role %} · {{ item.role | escape }}{% endif %}
+              {% if item.location %} · {{ item.location | escape }}{% endif %}
+              {% if item.paperurl %} · <a href="{{ item.paperurl | relative_url | escape }}">Paper ↗</a>{% endif %}
+            </div>
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endif %}
+{% endfor %}

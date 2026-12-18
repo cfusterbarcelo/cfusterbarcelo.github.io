@@ -1,54 +1,54 @@
 ---
 layout: archive
-title: "Publications"
+title: Publications
 permalink: /publications/
-excerpt: "Peer-reviewed publications, preprints, conference proceedings, and abstracts."
-author_profile: true
+excerpt: "Papers on microscopy, open science, medical imaging, biosignals and education, organised by research topic."
 stylesheet: /assets/css/publications.css
 ---
-
-{% include base_path %}
-
 {% assign categories_order = "Peer-review Journals,Preprints,Conference Proceedings,Conference Abstracts,Datasets,Misc" | split: "," %}
+{% assign topic_order = "Microscopy & segmentation,Open science & reproducibility,Medical imaging,Biosignals & biometrics,Education & academic life" | split: "," %}
+{% assign papers = site.publications | sort: 'date' | reverse %}
+{% assign topic_groups = papers | group_by: "topic" %}
+{% assign all_topics = topic_groups | map: "name" %}
+{% assign topics = topic_order | concat: all_topics | uniq %}
 {% capture keys %}{% for entry in site.data.publication_history %}{{ entry[0] }}|{% endfor %}{% endcapture %}
 {% assign snapshot_keys = keys | split: "|" | sort | reverse %}
 {% assign latest_key = snapshot_keys | first %}
 {% assign latest = site.data.publication_history[latest_key] %}
-{% if latest %}
-  {% include publication-tracker.html %}
-{% elsif site.author.googlescholar %}
-  <p>You can also find my articles on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
-{% endif %}
 
-{% for category in categories_order %}
-  {% assign publications_in_category = site.publications | where: "category", category %}
-
-  {% if publications_in_category.size > 0 %}
-    <h2 class="section-title publication-category" id="pub-{{ category | slugify }}">{{ category | replace: "Peer-review Journals", "Journal articles" | capitalize | escape }}</h2>
-    {% assign sorted_publications = publications_in_category | sort: "date" | reverse %}
-    {% for post in sorted_publications %}
-      <article class="pub-entry publication-entry">
-        <h3 class="publication-entry__title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-        <time class="publication-entry__year" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y" }}</time>
-        {% assign article = nil %}
-        {% if latest and post.scholar_id %}
-          {% assign article = latest.scholar.articles | where: "id", post.scholar_id | first %}
+<div class="catalogue" data-catalogue>
+  <aside class="topics">
+    <nav aria-label="Research topics">
+      <h2 class="eyebrow">Research topics</h2>
+      {% for topic in topics %}
+        {% if all_topics contains topic %}
+          {% assign topic_title = topic | default: 'Other research' %}
+          <a data-topic href="#{{ topic_title | slugify }}">{{ topic_title | escape }}</a>
         {% endif %}
-        {% if post.venue or article %}
-          <div class="meta">
-            {% if post.venue %}{{ post.venue | escape }}{% if post.location %}, {{ post.location | escape }}{% endif %}{% endif %}
-            {% if article %}
-              {% if post.venue %}<span aria-hidden="true"> · </span>{% endif %}
-              <a class="publication-citations" href="https://scholar.google.com/citations?view_op=view_citation&amp;user={{ latest.scholar.profile_id }}&amp;citation_for_view={{ latest.scholar.profile_id }}:{{ article.id }}" title="Google Scholar, {{ latest.date | date: '%d %B %Y' }}">{{ article.citations }} {% if article.citations == 1 %}citation{% else %}citations{% endif %}</a>
-            {% endif %}
-          </div>
-        {% endif %}
-        {% if post.authors %}
-          <div class="description">{{ post.authors | replace: "Caterina Fuster-Barceló", "<strong>Caterina Fuster-Barceló</strong>" }}</div>
-        {% elsif post.excerpt %}
-          <div class="description">{{ post.excerpt | remove: '<p>' | remove: '</p>' }}</div>
-        {% endif %}
-      </article>
+      {% endfor %}
+    </nav>
+    <a class="scholar" href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a>
+    {% if latest %}<a class="scholar" href="#citation-history">Citation history</a>{% endif %}
+  </aside>
+  <div class="paper-list">
+    {% include filters.html items=papers field="category" label="publications" placeholder="Search title, author or venue" %}
+    {% for topic in topics %}
+      {% if all_topics contains topic %}
+        {% assign topic_title = topic | default: 'Other research' %}
+        {% assign group = topic_groups | where: "name", topic | first %}
+        <section id="{{ topic_title | slugify }}" data-group>
+          <h2>{{ topic_title | escape }} <span data-count>{{ group.items.size }}</span></h2>
+          {% for priority in (1..2) %}
+            {% for post in group.items %}
+              {% if priority == 1 and post.featured != true %}{% continue %}{% endif %}
+              {% if priority == 2 and post.featured %}{% continue %}{% endif %}
+              {% include paper.html %}
+            {% endfor %}
+          {% endfor %}
+        </section>
+      {% endif %}
     {% endfor %}
-  {% endif %}
-{% endfor %}
+    {% if latest %}{% include publication-tracker.html %}{% endif %}
+    <a class="credit" href="{{ '/images/research/credits.txt' | relative_url }}">Images &amp; diagrams</a>
+  </div>
+</div>

@@ -1,20 +1,27 @@
-A Github Pages template for academic websites. This was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License. See LICENSE.md.
+# Caterina Fuster-Barceló
 
-I think I've got things running smoothly and fixed some major bugs, but feel free to file issues or make pull requests if you want to improve the generic template / theme.
+This is my academic website, built with Jekyll and hosted on GitHub Pages.
 
-### Note: if you are using this repo and now get a notification about a security vulnerability, delete the Gemfile.lock file. 
+## Edit the website
 
-# Instructions
+- The homepage is in `_pages/about.md`. The three research highlights come from `_data/selected_outputs.yml`. Recent talks and teaching are pulled from the collections automatically.
+- Navigation lives in `_data/navigation.yml`. The Teaching & outreach menu and the links on those pages use the same list.
+- Add a Markdown file to `_publications`, `_software`, `_talks`, `_teaching`, `_events` or `_portfolio`. Keep existing permalinks stable when updating records. The archives and full online CV read these files directly.
+- Each publication has a `topic` for grouping and a `category` for filtering. Use the existing topic names when applicable. Adjust their order in `_pages/publications.html`. Set `featured: true` to put a paper first within its topic. If a journal article has a different year from its original preprint date, set `publication_year` for display.
+- Set `image` to a path relative to `images/` or use a `diagram` key from `_includes/paper-diagram.html`. Credit images in `images/research/credits.txt`. Software logos are keyed by URL slug in `_data/software_logos.yml`.
+- For a new location on a talk or event map, add coordinates to `_data/map_locations.yml`. Use `map_location` to match a city if the display location includes a venue.
+- Site typography and colours are in `assets/css/site.css`, with publication styles in `assets/css/publications.css`. The self-hosted Montserrat and IBM Plex Sans variable fonts are WOFF2 conversions from [Google Fonts](https://github.com/google/fonts) with their licenses in `assets/fonts/`.
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this repository](https://github.com/academicpages/academicpages.github.io) by clicking the "fork" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+## Update the CVs
 
-See more info at https://academicpages.github.io/
+The short web profile is in `_pages/cv.md`. Keep the detailed appointments, awards, degrees, service and training lists in `_pages/cv-full.md`. The PDF generator reads the full page’s Markdown headings and bullet lists, plus the six collections. The one-page PDF has an editorial selection in `short_cv()` in `_scripts/build_cv.py`.
+
+After changing these records, regenerate the downloads with Python 3.10+ and include the PDFs from `files/` in the same commit.
+
+```sh
+python3 -m pip install reportlab fonttools brotli PyYAML
+python3 _scripts/build_cv.py
+```
 
 ## Update the publication statistics
 
@@ -23,16 +30,17 @@ See more info at https://academicpages.github.io/
 3. Run `bundle exec ruby _scripts/publication_snapshot.rb YYYY-MM-DD /path/to/scholar.html` with the date the profile was observed. The script also accepts a JSON file matching the `scholar` object in a previous snapshot.
 4. Commit the new file under `_data/publication_history/` with any catalogue edits. The publications page shows the newest snapshot and keeps older dates in its update history.
 
-## To run locally (not on GitHub Pages, to serve on your own computer)
+## Preview locally
 
-1. Clone the repository and made updates as detailed above
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
-1. Run `bundle clean` to clean up the directory (no need to run `--force`)
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `bundle exec jekyll liveserve` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+With Ruby and Bundler installed, run the following from the project root.
 
-# Changelog -- bugfixes and enhancements
+```sh
+bundle install
+bundle exec jekyll serve --config _config.yml,_config.dev.yml
+```
 
-There is one logistical issue with a ready-to-fork template theme like academic pages that makes it a little tricky to get bug fixes and updates to the core theme. If you fork this repository, customize it, then pull again, you'll probably get merge conflicts. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch. 
+Open [the local site](http://localhost:4000/). Use `JEKYLL_ENV=production bundle exec jekyll build` for a production build.
 
-To support this, all changes to the underlying code appear as a closed issue with the tag 'code change' -- get the list [here](https://github.com/academicpages/academicpages.github.io/issues?q=is%3Aclosed%20is%3Aissue%20label%3A%22code%20change%22%20). Each issue thread includes a comment linking to the single commit or a diff across multiple commits, so those with forked repositories can easily identify what they need to patch.
+## Credits
+
+Originally based on [AcademicPages](https://github.com/academicpages/academicpages.github.io), a fork of [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) by Michael Rose. See [LICENSE](LICENSE).

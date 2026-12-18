@@ -15,7 +15,7 @@ In January 2024, I co-organized and participated in the **deepImageJ and friends
 
 This hackathon was part of the broader AI4Life efforts to foster accessible, interoperable AI tools for life science imaging and was focused on enhancing usability, documentation, and plugin compatibility.
 
-🔗 [AI4Life Website](https://ai4life.eurobioimaging.eu)
+[AI4Life Website](https://ai4life.eurobioimaging.eu)
 
 ### Highlights
 - Development sprint on deepImageJ and its integration in Fiji.

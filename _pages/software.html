@@ -1,29 +1,27 @@
 ---
 layout: archive
-title: "Software & Resources"
+title: Software & resources
 permalink: /software/
-excerpt: "Software tools, community resources, and reusable outputs."
-author_profile: true
+excerpt: "Open-source bioimage analysis tools and resources I have helped develop and support."
+intro: "I work with developers and microscopists to make deep learning models easier to find, run and reuse."
 ---
-
-{% include base_path %}
-
-{% assign categories = "Software,Community Tool,Resource" | split: "," %}
-{% for category in categories %}
-  {% assign items_in_category = site.software | where: "type", category | sort: "order" %}
-  {% if items_in_category.size > 0 %}
-    <h2 class="section-title">{{ category }}</h2>
-    {% for post in items_in_category %}
-      <div class="software-entry">
-        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        <span class="content-badge">{{ post.type }}</span>
-        {% if post.role %}
-          <span class="role-badge">{{ post.role }}</span>
-        {% endif %}
-        {% if post.excerpt %}
-          <div class="description">{{ post.excerpt }}</div>
-        {% endif %}
+<div class="tools">
+  {% assign tools = site.software | sort: "order" %}
+  {% for tool in tools %}
+    <article>
+      {% include logo.html tool=tool %}
+      <div>
+        <p class="eyebrow">{{ tool.role }} · {{ tool.type }}</p>
+        <h2><a href="{{ tool.url | relative_url }}">{{ tool.title }}</a></h2>
+        <p>{{ tool.excerpt }}</p>
+        <nav class="links" aria-label="{{ tool.title }} links">
+          <a href="{{ tool.tool_url }}">{% if tool.tool_url contains 'github.com/' %}Repository{% else %}Website{% endif %} ↗</a>
+          {% if tool.docs_url and tool.docs_url != tool.tool_url %}<a href="{{ tool.docs_url }}">Docs</a>{% endif %}
+          {% if tool.paper_path %}<a href="{{ tool.paper_path | relative_url }}">Paper</a>{% endif %}
+          {% if tool.talk_path %}<a href="{{ tool.talk_path | relative_url }}">Talk</a>{% endif %}
+        </nav>
       </div>
-    {% endfor %}
-  {% endif %}
-{% endfor %}
+    </article>
+  {% endfor %}
+</div>
+<a class="credit" href="{{ '/images/software/credits.txt' | relative_url }}">Logo credits</a>

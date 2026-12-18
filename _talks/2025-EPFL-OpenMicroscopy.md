@@ -18,7 +18,7 @@ The session included:
 - Interactive image annotation with **SAMJ**, powered by the Segment Anything Model
 - Practical tools and strategies for deploying DL models in ImageJ/Fiji
 
-📁 **Slides & Materials**: [Zenodo (10.5281/zenodo.15023685)](https://zenodo.org/records/15023685)  
-💻 **GitHub Repository**: [Workshop Materials – EPFL 2025](https://github.com/deepimagej/Workshop-materials/tree/main/OpenMicroscopyEPFL-2025)
+**Slides & Materials**: [Zenodo (10.5281/zenodo.15023685)](https://zenodo.org/records/15023685)<br>
+**GitHub Repository**: [Workshop Materials – EPFL 2025](https://github.com/deepimagej/Workshop-materials/tree/main/OpenMicroscopyEPFL-2025)
 
 This workshop aimed to equip researchers with accessible tools and workflows to bridge the gap between AI model development and real-world application in the life sciences.

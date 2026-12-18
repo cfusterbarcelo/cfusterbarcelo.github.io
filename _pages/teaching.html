@@ -1,64 +1,9 @@
 ---
 layout: archive
-title: "Teaching"
+title: Teaching & mentoring
+section: teaching
 permalink: /teaching/
-excerpt: "Courses, thesis supervision, and mentoring activities."
-author_profile: true
+excerpt: "Courses, thesis projects and mentoring in computational imaging and machine learning."
+intro: "I teach hands-on microscopy courses and mentor students as they design and test their first image analysis workflows."
 ---
-
-{% include base_path %}
-
-<!-- Bachelor Thesis -->
-<h2 class="section-title">Bachelor Theses</h2>
-{% assign bt = site.teaching | where: "type", "Bachelor Thesis" | sort: "date" | reverse %}
-{% for post in bt %}
-  <div class="teaching-entry">
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span class="year-badge">{{ post.date | date: "%Y" }}</span>
-    <div class="meta">{{ post.venue }} — {{ post.location }}</div>
-  </div>
-{% endfor %}
-
-<!-- Master Thesis -->
-<h2 class="section-title">Master Theses</h2>
-{% assign mt = site.teaching | where: "type", "Master Thesis" | sort: "date" | reverse %}
-{% for post in mt %}
-  <div class="teaching-entry">
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span class="year-badge">{{ post.date | date: "%Y" }}</span>
-    <div class="meta">{{ post.venue }} — {{ post.location }}</div>
-  </div>
-{% endfor %}
-
-<!-- Master Courses -->
-<h2 class="section-title">Courses in Master Programs</h2>
-{% assign mc = site.teaching | where: "type", "Master course" | sort: "date" | reverse %}
-{% for post in mc %}
-  <div class="teaching-entry">
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span class="year-badge">{{ post.date | date: "%Y" }}</span>
-    <div class="meta">{{ post.venue }} — {{ post.location }}</div>
-  </div>
-{% endfor %}
-
-<!-- Training Courses -->
-<h2 class="section-title">Training Courses and Bootcamps</h2>
-{% assign training = site.teaching | where: "type", "Training course" | sort: "date" | reverse %}
-{% for post in training %}
-  <div class="teaching-entry">
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span class="year-badge">{{ post.date | date: "%Y" }}</span>
-    <div class="meta">{{ post.venue }} — {{ post.location }}</div>
-  </div>
-{% endfor %}
-
-<!-- Mentoring -->
-<h2 class="section-title">Mentoring</h2>
-{% assign mentoring = site.teaching | where: "type", "Mentoring" | sort: "date" | reverse %}
-{% for post in mentoring %}
-  <div class="teaching-entry">
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span class="year-badge">{{ post.date | date: "%Y" }}</span>
-    <div class="meta">{{ post.venue }} — {{ post.location }}</div>
-  </div>
-{% endfor %}
+{% include activities.html %}

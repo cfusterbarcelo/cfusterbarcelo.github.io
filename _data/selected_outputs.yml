@@ -1,19 +1,17 @@
-- title: "Are Vision Foundation Models Foundational for Electron Microscopy Image Segmentation?"
-  kind: "Paper"
-  url: "/publication/2026-vfms-electron-microscopy"
-  description: "Studies when vision foundation models transfer across electron microscopy datasets and where lightweight adaptation still fails."
+- title: Foundation models for microscopy
+  url: /publication/2026-vfms-electron-microscopy
+  image: mitochondria.jpg
+  alt: Electron micrograph with mitochondria highlighted in orange.
+  description: I study how well models trained to segment mitochondria transfer between electron microscopy datasets.
 
-- title: "BioImage Model Zoo"
-  kind: "Lecture"
-  url: "/talks/2026-EBI-BioImage-Model-Zoo"
-  description: "Invited EMBL-EBI training lecture on how pre-trained models can be discovered, shared, and reused in microscopy workflows."
+- title: Interactive image annotation
+  url: /software/samj/
+  image: samj.png
+  alt: SAMJ outlines objects inside a selection on ImageJ’s Blobs example.
+  description: I co-developed SAMJ to help researchers annotate images in Fiji using the Segment Anything Model.
 
-- title: "SAMJ"
-  kind: "Software"
-  url: "/software/samj/"
-  description: "Brings Segment Anything-based interactive annotation into Fiji/ImageJ for practical microscopy analysis and reproducible labeling workflows."
-
-- title: "BioImage.IO Chatbot"
-  kind: "Resource"
-  url: "/software/bioimageio-chatbot/"
-  description: "Community-driven assistant that turns distributed bioimage analysis documentation into searchable, task-oriented guidance."
+- title: Reproducible bioimage analysis
+  url: /publication/2026-globias-reproducibility
+  image: embryo.jpg
+  alt: A Drosophila embryo from the tissue-flow workflow.
+  description: I led a GloBIAS study group investigating which steps of a published tissue-flow analysis in fruit fly embryos we could reproduce.

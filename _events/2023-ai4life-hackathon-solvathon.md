@@ -15,7 +15,7 @@ In October 2023, I joined the **AI4Life Hackathon and Solvathon**, held at [EMBL
 
 This initiative, organized by [AI4Life](https://ai4life.eurobioimaging.eu), aimed to bridge the gap between AI developers and bioimage analysts, encouraging community-driven solutions and enhancing model accessibility across infrastructures.
 
-🔗 [Event Page – AI4Life](https://ai4life.eurobioimaging.eu/event/ai4life-hackathon-solvathon/)
+[Event Page – AI4Life](https://ai4life.eurobioimaging.eu/event/ai4life-hackathon-solvathon/)
 
 ### Highlights
 - Focus on interoperability and FAIR deployment of deep learning models.
